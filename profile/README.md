@@ -8,7 +8,7 @@ QBeeTs is a project that allows users to assemble their instruments using ESP32/
 ## The components
 The project is composed by mainly three components working together:
 
-3) The <strong>QHive</strong> is the python framework that allow to send command and orchestrate sequences to various QBeeTs instruments. 
+1) The <strong>QHive</strong> is the python framework that allow to send command and orchestrate sequences to various QBeeTs instruments. 
 
 2) The <strong>QComb</strong> is the communication layer between the QBeeTs and the QHive. The communication is happening in different ways. On the one hand the connection from the QComb and the QHive is granted by an USB serial link to the PC. On the other hand the connection from the a QComb and its QBeeTs is granted via an ESP-NOW links.
 
